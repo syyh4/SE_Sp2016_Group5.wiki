@@ -1,4 +1,4 @@
-Welcome to the SE_Sp2016_Group5 wiki!
+# Welcome to the SE_Sp2016_Group5 wiki!
 
 Course Title: Software Engineering 1 - SP 2016
 
