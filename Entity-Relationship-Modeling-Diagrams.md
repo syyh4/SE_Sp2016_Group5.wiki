@@ -1,7 +1,5 @@
 ## Author:
-Primary Author: Luke Anderson
-
-Secondary Author: Wil Thuston
+We all worked together for a whole afternoon.
 
 
 ## Entity-Relationship Modeling Diagrams
