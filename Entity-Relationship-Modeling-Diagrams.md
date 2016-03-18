@@ -1,4 +1,7 @@
 ## Author:
+Primary Author: Luke Anderson
+
+Secondary Author: Wil Thuston
 
 
 ## Entity-Relationship Modeling Diagrams
