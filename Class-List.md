@@ -1,8 +1,6 @@
 # Page Info
 
-Primary Author: Anthony Forsythe
-
-Second Author: Shizeng Yao
+We all worked together for a whole afternoon.
 
 # Primary Classes
 _These are the main classes of the program excluding all of the Model View Controller classes_
