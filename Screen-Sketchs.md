@@ -1,7 +1,5 @@
 ## Authors:
-Primary Author: Ethan Hannah
-
-Secondary Author: Anthony Forsythe
+We all worked together for a whole afternoon.
 
 ## Screen sketches:
 ### Screen sketch for "User Profile"
