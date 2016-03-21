@@ -1,11 +1,13 @@
 # Welcome to the SE_Sp2016_Group5 wiki!
 
-Course Title: Software Engineering 1 - SP 2016
+## Project Title: LinkdeIN.
 
-Professor: Dr. Sean Goggins, Justin Schuyler
+## Group Members: 
+Ethan Hannah, Anthony Forsythe, Wil Thuston, Luke Anderson, Shizeng Yao
 
-Group Number: 5
+## Summary:
+We are developing a new "LinkedIn" website.
 
-Project Summary: A new version of LinkdeIN.
+From our website, user (person or company) could register an account, login, show personal profile, search for other people or companies and public new posts.
 
-Group Members: Ethan Hannah, Anthony Forsythe, Wil Thuston, Luke Anderson, Shizeng Yao
+All information will be kept in a database. 
