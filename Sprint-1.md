@@ -6,6 +6,10 @@
 * Time: 3:15 Pm to 5 Pm
 
 ## Attendees
+* Luke Anderson
+* Wil Thuston
+* Anthony Forsythe
+* Shizeng Yao
 
 ## Sprint 1 Milestones
 1. Created completed ERD
