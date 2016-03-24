@@ -1,6 +1,6 @@
 # Welcome to the SE_Sp2016_Group5 wiki!
 
-## Project Title: LinkdeIN.
+## Project Title: LinkedIN.
 
 ## Group Members: 
 Ethan Hannah, Anthony Forsythe, Wil Thuston, Luke Anderson, Shizeng Yao
