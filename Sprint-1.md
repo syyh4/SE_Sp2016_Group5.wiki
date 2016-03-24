@@ -8,4 +8,9 @@
 ## Attendees
 
 ## Sprint 1 Milestones
+1. Created completed ERD
+2. set up unit tests
+3. Created phototshoped user interface
+4. Created database SQL
+
 
