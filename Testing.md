@@ -1,0 +1,51 @@
+##Test suite: User Account Functionality##
+
+**Creating accounts**
+* Input: account details, Name, email etc.
+* Output: The database creates the account and has all the same accounts details.
+
+**Deleting accounts**
+* Input: User request to remove account
+* Output: The database removes everything related with the account.
+
+**Logging in**
+* Input: username and password
+* Output: User is logged into the account and can view logged in pages.
+
+**Logging out**
+* Input: User leaves site / clicks to log out
+* Output: user can no longer view logged in pages.
+
+**Editing account info**
+* Input: Account info changed on website by logged in user.
+* Output: Account info changed for user in the database
+
+
+##Test suite: Multi User Functionality##
+
+**Sending/Receiving messages**
+* Input: User sends a message to another user.
+* Output: The user that was sent a message receives the message.
+
+**Adding Posts**
+* Input: User submits a post.
+* Output: Other users can view post.
+
+**Adding a contact**
+* Input: User requests to be a contact with another user.
+* Output: The other user receives the request and can accept/deny the request
+
+
+## Test suite: Database Functionality
+
+**Searching**
+* Input: User submits a query.
+* Output: Database receives query and returns pertinent results.
+
+**Email verification**
+* Input: An email address from creating/changing email addresses for an account
+* Output: An email verification is sent to the email which provides a link to confirm.
+
+**Security of logged in pages**
+* Input: A non-logged in user goes to a url of a logged in page
+* Output: Access to view the page is denied.
