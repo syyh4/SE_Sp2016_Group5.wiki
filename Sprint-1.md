@@ -16,5 +16,6 @@
 2. set up unit tests
 3. Created phototshoped user interface
 4. Created database SQL
+5. Setup Azure server
 
 
