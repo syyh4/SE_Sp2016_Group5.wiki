@@ -58,7 +58,7 @@
 #Integration Testing#
 **Our Integration Testing Plan:** Our team will preform integration testing by ...
 <br>
-**What needs to be integrated? When?** The model, view and controller of our project needs to be integrated together. The azure database needs to be integrated with the website made with bootstrap. All of these components need to be 
+**What needs to be integrated? When?** The model, view and controller of our project needs to be integrated together. The azure database needs to be integrated with the bootstrap made website. All of these components need to be 
 
 # Verification Tests and Validation Tests #
 **Verification:**
