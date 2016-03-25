@@ -10,7 +10,7 @@ https://github.com/syyh4/SE_Sp2016_Group5
 ##2. Requirements Analysis:
 (link in Github: https://github.com/syyh4/SE_Sp2016_Group5/wiki/Requirements-Analysis)
 
-	### User Requirements
+### User Requirements
 *  	There will be a login system for users.
 *       There will be user profiles (Person, Company, etc.).
 *  	The person profiles will have skills.
