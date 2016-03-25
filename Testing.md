@@ -1,4 +1,4 @@
-##Test suite: User Account Functionality##
+##Test Suite: User Account Functionality##
 
 **Creating accounts**
 * Input: account details, Name, email etc.
@@ -21,7 +21,7 @@
 * Output: Account info changed for user in the database
 
 
-##Test suite: Multi User Functionality##
+##Test Suite: Multi User Functionality##
 
 **Sending/Receiving messages**
 * Input: User sends a message to another user.
@@ -36,7 +36,7 @@
 * Output: The other user receives the request and can accept/deny the request
 
 
-## Test suite: Database Functionality
+## Test Suite: Database Functionality
 
 **Searching**
 * Input: User submits a query.
