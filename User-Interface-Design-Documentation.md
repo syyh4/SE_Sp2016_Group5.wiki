@@ -1,1 +1,3 @@
-blah.
+The User Interface for LinkedIn is simple and clean. The web application will be created using Twitter Bootstrap.
+
+You can easily create an account with a username, password, password confirmation, and email. You can also login from the home screen as well. You can also register from the login page. Once logged in, you can view your profile page which includes an "About Me" section, contact information, and skills. You also have a "My Feed" section in which you can see what your connections/friends are doing on LinkedIn in real time. LinkedIn is a very great way to search for other companies or people using the search option. You can filter results. A company can also have a profile page that can include it's location, current employees, and available positions. 
