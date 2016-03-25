@@ -62,14 +62,20 @@
 
 # Verification Tests and Validation Tests #
 **Verification:**
-* Email Verification
 * Creating/Deleting Accounts
 * Logging in/ Logging out
 * Editing Account Info
 * Sending/Receiving messages
 * Adding Posts
 * Adding Contacts
+* Searching 
+* Email Verification
+* Security of Logged in pages
+* Tests checking if we are building the project right
 
 <br>
 **Validation Tests:** 
 * Includes all regression testing
+* Testing whether the software is fit for use and satisfies the business need.
+* Evaluating the final project to check if it meets the business needs
+* Tests checking if we are building the right product
