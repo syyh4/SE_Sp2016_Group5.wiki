@@ -66,7 +66,8 @@
 * Creating/Deleting Accounts
 * Logging in/ Logging out
 * Editing Account Info
-* 
+* Sending/Receiving messages
+*
 
 <br>
 **Validation Tests:** 
