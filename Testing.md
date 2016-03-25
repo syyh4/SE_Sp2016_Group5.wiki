@@ -60,6 +60,6 @@
 <br>
 **What needs to be integrated? When?** The model, view and controller of our project needs to be integrated together. The azure database needs to be integrated with the website made with bootstrap. 
 
-#Verification Tests and Validation Tests# 
+#Verification Tests and Validation Tests
 **Verification:** The email verification test is a verification test. 
 **Validation Tests:**
