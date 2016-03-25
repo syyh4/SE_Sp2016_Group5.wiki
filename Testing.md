@@ -64,8 +64,9 @@
 **Verification:**
 * Email Verification
 * Creating/Deleting Accounts
-* Logging in/ logging out
-
+* Logging in/ Logging out
+* Editing Account Info
+* 
 
 <br>
 **Validation Tests:** 
