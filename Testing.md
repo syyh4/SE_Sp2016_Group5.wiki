@@ -49,3 +49,8 @@
 **Security of logged in pages**
 * Input: A non-logged in user goes to a url of a logged in page
 * Output: Access to view the page is denied.
+
+
+
+#Regression Testing#
+Description: Regression testing is making sure that when adding new code and functionality to the project that what was in the project previously still preforms correctly after it was altered or interfaced with other software
