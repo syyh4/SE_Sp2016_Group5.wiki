@@ -76,6 +76,6 @@
 <br>
 **Validation Tests:** 
 * Includes all regression testing
-* Testing whether the software is fit for use and satisfies the business need.
+* Testing whether the software is fit for use and satisfies the business need
 * Evaluating the final project to check if it meets the business needs
 * Tests checking if we are building the right product
