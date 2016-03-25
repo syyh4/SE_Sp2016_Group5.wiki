@@ -1,50 +1,50 @@
 ##Test Suite: User Account Functionality##
 
 **Creating accounts**
-* Input: account details, Name, email etc.
-* Output: The database creates the account and has all the same account details.
+* Input: account details, Name, email etc
+* Output: The database creates the account and has all the same account details
 
 **Deleting accounts**
 * Input: User request to remove account
-* Output: The database removes everything related with the account.
+* Output: The database removes everything related with the account
 
 **Logging in**
 * Input: username and password
-* Output: User is logged into the account and can view logged in pages.
+* Output: User is logged into the account and can view logged in pages
 
 **Logging out**
 * Input: User leaves site / clicks to log out
-* Output: user can no longer view logged in pages.
+* Output: User can no longer view logged in pages
 
 **Editing account info**
-* Input: Account info changed on website by logged in user.
+* Input: Account info changed on website by logged in user
 * Output: Account info changed for user in the database
 
 
 ##Test Suite: Multi User Functionality##
 
 **Sending/Receiving messages**
-* Input: User sends a message to another user.
-* Output: The user that was sent a message receives the message.
+* Input: User sends a message to another user
+* Output: The user that was sent a message receives the message
 
 **Adding Posts**
-* Input: User submits a post.
-* Output: Other users can view post.
+* Input: User submits a post
+* Output: Other users can view post
 
 **Adding a contact**
-* Input: User requests to be a contact with another user.
+* Input: User requests to be a contact with another user
 * Output: The other user receives the request and can accept/deny the request
 
 
 ## Test Suite: Database Functionality
 
 **Searching**
-* Input: User submits a query.
-* Output: Database receives query and returns pertinent results.
+* Input: User submits a query
+* Output: Database receives query and returns pertinent results
 
 **Email verification**
 * Input: An email address from creating/changing email addresses for an account
-* Output: An email verification is sent to the email which provides a link to confirm.
+* Output: An email verification is sent to the email which provides a link to confirm
 
 **Security of logged in pages**
 * Input: A non-logged in user goes to a url of a logged in page
@@ -56,7 +56,7 @@
 <br>**Our Regression Testing Plan:** We will make use of github to know how the project changes. The testing guy for each sprint will test daily all functionality of the project that was affected by changes. When our team meets up and works hard together adding a lot of changes we will collaboratively communicate what we are changing and we will be preforming tests after we make significant changes.
 
 #Integration Testing#
-**Our Integration Testing Plan:** Our team will preform integration testing by testing that program components integrate and interact as expected. Using github we will be able to see the code for the separate components which will help us in preforming our integration testing.
+**Our Integration Testing Plan:** Our team will preform integration testing by checking that program components integrate and interact as expected. Using github we will be able to see the code for the separate components which will help us in preforming our integration testing.
 <br>
 **What needs to be integrated? When?** The model, view and controller of our project needs to be integrated together. The azure database needs to be integrated with the bootstrap made website. All of these components need to be integrated together whenever possible. Integrating the components into the project will make the project easier to test and  will ensure that all the components of the project will work together flawlessly at the end of the project. 
 
