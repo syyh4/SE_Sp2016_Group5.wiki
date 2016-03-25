@@ -67,7 +67,8 @@
 * Logging in/ Logging out
 * Editing Account Info
 * Sending/Receiving messages
-*
+* Adding Posts
+* Adding Contacts
 
 <br>
 **Validation Tests:** 
