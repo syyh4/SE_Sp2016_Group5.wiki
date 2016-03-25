@@ -1,7 +1,7 @@
 ##Test Suite: User Account Functionality##
 
 **Creating accounts**
-* Input: account details, Name, email etc
+* Input: account details, name, email etc
 * Output: The database creates the account and has all the same account details
 
 **Deleting accounts**
