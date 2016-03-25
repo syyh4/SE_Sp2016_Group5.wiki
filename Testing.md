@@ -53,4 +53,4 @@
 
 #Regression Testing#
 **Description:** Regression testing is making sure that when adding new code and functionality to the project that what was in the project previously still preforms correctly after it was altered or interfaced with other software
-**Our Regression Testing Plan:** We will make use of github to know how the project changes. The testing guy for each sprint will test daily all functionality of the project that was affected by changes. When we our team meets up and works hard together adding a lot of changes we will collaboratively communicate what we are changing and the will be preforming tests after we make significant changes.
+</br>**Our Regression Testing Plan:** We will make use of github to know how the project changes. The testing guy for each sprint will test daily all functionality of the project that was affected by changes. When we our team meets up and works hard together adding a lot of changes we will collaboratively communicate what we are changing and the will be preforming tests after we make significant changes.
