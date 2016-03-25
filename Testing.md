@@ -48,15 +48,15 @@
 
 **Security of logged in pages**
 * Input: A non-logged in user goes to a url of a logged in page
-* Output: Access to view the page is denied.
+* Output: Access to view the page is denied
 
 
 #Regression Testing#
-**Description:** Regression testing is making sure that when adding new code and functionality to the project that what was in the project previously still preforms correctly after it was altered or interfaced with other software
+**Description:** Regression testing is making sure that when adding new code and functionality to the project the previous project's functions still preform correctly after it was altered or interfaced with the changes.
 <br>**Our Regression Testing Plan:** We will make use of github to know how the project changes. The testing guy for each sprint will test daily all functionality of the project that was affected by changes. When our team meets up and works hard together adding a lot of changes we will collaboratively communicate what we are changing and we will be preforming tests after we make significant changes.
 
 #Integration Testing#
-**Our Integration Testing Plan:** Our team will preform integration testing by ...
+**Our Integration Testing Plan:** Our team will preform integration testing by testing that program components integrate and interact as expected. Using github we will be able to see the code for the separate components which will help us in preforming our integration testing.
 <br>
 **What needs to be integrated? When?** The model, view and controller of our project needs to be integrated together. The azure database needs to be integrated with the bootstrap made website. All of these components need to be integrated together whenever possible. Integrating the components into the project will make the project easier to test and  will ensure that all the components of the project will work together flawlessly at the end of the project. 
 
