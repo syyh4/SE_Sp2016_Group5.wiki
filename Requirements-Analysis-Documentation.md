@@ -1,15 +1,15 @@
-Linkedin
+# Linkedin
 
-Authors: Luke Anderson, Ethan Hannah, Wil Thuston, Anthony Forsythe, Shizeng Yao
+## Authors: Luke Anderson, Ethan Hannah, Wil Thuston, Anthony Forsythe, Shizeng Yao
 
 Version: 1.0
 Date: Mar 18th, 2016
  
-1. Github repository:
+## 1. Github repository:
 https://github.com/syyh4/SE_Sp2016_Group5
-2. Requirements Analysis:
+##2. Requirements Analysis:
 (link in Github: https://github.com/syyh4/SE_Sp2016_Group5/wiki/Requirements-Analysis)
-	User Requirements
+	### User Requirements
 *  	There will be a login system for users.
 *       There will be user profiles (Person, Company, etc.).
 *  	The person profiles will have skills.
@@ -23,16 +23,16 @@ https://github.com/syyh4/SE_Sp2016_Group5
 *  	Users will have an ability to search for companies.
 *  	Users will have connections to other users.
 
- 	System Requirements
+ 	###System Requirements
 *  	The system will have a MySQL database.
 *  	The system will be made using Bootstrap.
 
-	Functional Requirements
+	###Functional Requirements
 * 	The system must be able to have multiple users.
 *  	The system will limit access to authorized users
 *  	The system will allow users to enter in details about their skills,endorsements, and interests.
  
-	Non-Functional Requirements
+	###Non-Functional Requirements
 *  	The system must support at least 10,000 users.
 *  	The system’s response time for loading a screen must not exceed 500 milliseconds.
 *  	The system will use a hash and salt method of storing passwords to provide security.
