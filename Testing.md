@@ -54,3 +54,12 @@
 #Regression Testing#
 **Description:** Regression testing is making sure that when adding new code and functionality to the project that what was in the project previously still preforms correctly after it was altered or interfaced with other software
 <br>**Our Regression Testing Plan:** We will make use of github to know how the project changes. The testing guy for each sprint will test daily all functionality of the project that was affected by changes. When we our team meets up and works hard together adding a lot of changes we will collaboratively communicate what we are changing and the will be preforming tests after we make significant changes.
+
+#Integration Testing#
+**Our Integration Testing Plan:** Our team will preform integration testing by ...
+<br>
+**What needs to be integrated? When?** The model, view and controller of our project needs to be integrated together. The azure database needs to be integrated with the website made with bootstrap. 
+
+#Verification Tests and Validation Tests# 
+**Verification:** The email verification test is a verification test. 
+**Validation Tests:**
