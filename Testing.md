@@ -2,7 +2,7 @@
 
 **Creating accounts**
 * Input: account details, Name, email etc.
-* Output: The database creates the account and has all the same accounts details.
+* Output: The database creates the account and has all the same account details.
 
 **Deleting accounts**
 * Input: User request to remove account
