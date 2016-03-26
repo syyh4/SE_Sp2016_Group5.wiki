@@ -1,9 +1,10 @@
 ## User Acceptance Testing ##
 Users will test the software to make sure it can handle real world application and provide insight into the quality assurance of the project. 
 <br>
-These tests include but are not limited to the following: 
+**These tests include but are not limited to the following:**
 * The user interface of the project must be effective
 * The users must feel good about using the application
+<br>
 **All of these implemented functionalities must be quality assured to work effectively by user testers**
 * Creating/deleting accounts
 * Logging in/Logging out
