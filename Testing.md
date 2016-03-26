@@ -1,3 +1,18 @@
+## User Acceptance Testing ##
+Users will test the software to make sure it can handle real world application and provide insight into the quality assurance of the project. 
+<br>
+These tests include but are not limited to the following: 
+* Creating accounts must work
+* Creating posts must work
+* Adding contacts must work
+* Sending and receiving messages must work
+* Editing account details must work
+* The user interface of the project must be effective
+* The users must feel good about using the application
+
+
+
+
 ##Test Suite: User Account Functionality##
 
 **Creating accounts**
