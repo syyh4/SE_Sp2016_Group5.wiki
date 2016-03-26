@@ -2,16 +2,16 @@
 Users will test the software to make sure it can handle real world application and provide insight into the quality assurance of the project. 
 <br>
 These tests include but are not limited to the following: 
-* Creating accounts must work
-* Creating posts must work
-* Adding contacts must work
-* Sending and receiving messages must work
-* Editing account details must work
 * The user interface of the project must be effective
 * The users must feel good about using the application
-
-
-
+**All of these implemented functionalities must be quality assured to work effectively by user testers**
+* Creating/deleting accounts
+* Logging in/Logging out
+* Editing account information
+* adding posts
+* adding contacts
+* searching
+* email verification 
 
 ##Test Suite: User Account Functionality##
 
@@ -31,9 +31,9 @@ These tests include but are not limited to the following:
 * Input: User leaves site / clicks to log out
 * Output: User can no longer view logged in pages
 
-**Editing account info**
-* Input: Account info changed on website by logged in user
-* Output: Account info changed for user in the database
+**Editing account information**
+* Input: Account information changed on website by logged in user
+* Output: Account information changed for user in the database
 
 
 ##Test Suite: Multi User Functionality##
