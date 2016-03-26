@@ -5,7 +5,7 @@ Users will test the software to make sure it can handle real world application a
 * The user interface of the project must be effective
 * The users must feel good about using the application
 <br>
-**All of these implemented functionalities must be quality assured to work effectively by user testers**
+**Functionalities must be quality assured to work effectively by user testers**
 * Creating/deleting accounts
 * Logging in/Logging out
 * Editing account information
