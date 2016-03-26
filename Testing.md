@@ -1,4 +1,4 @@
-## User Acceptance Testing ##
+# User Acceptance Testing #
 Users will test the software to make sure it can handle real world application and provide insight into the quality assurance of the project. 
 **These tests include but are not limited to the following:**
 * The user interface of the project must be effective
