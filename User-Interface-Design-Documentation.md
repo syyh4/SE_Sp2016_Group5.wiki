@@ -2,8 +2,8 @@ The User Interface for LinkedIn is simple and clean. The web application will be
 
 You can easily create an account with a username, password, password confirmation, and email. You can also login from the home screen as well. You can also register from the login page. Once logged in, you can view your profile page which includes an "About Me" section, contact information, and skills. You also have a "My Feed" section in which you can see what your connections/friends are doing on LinkedIn in real time. LinkedIn is a very great way to search for other companies or people using the search option. You can filter results. A company can also have a profile page that can include it's location, current employees, and available positions. 
 
-### Screens
-[Connected Pages Screen](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Sprint%201/User%20Interface/ConnectedPages.png)
+##  Screens
+### [Connected Pages Screen](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Sprint%201/User%20Interface/ConnectedPages.png)
 * Below is an image of all the current pages for sprint 2. The image shows which pages are connected. Details of how each one is connected to the other is specifically described in that pages section of this document.
 
 [Company Profile Page](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Sprint%201/User%20Interface/CompanyProfile.png)
