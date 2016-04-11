@@ -16,5 +16,24 @@ Function calls on this page:
 * fetch_open_positions( companyId )
 * fetch_position _salary_info( position )
 
+[Index Page](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Sprint%201/User%20Interface/Index.png)
+* The register page allows users to become registered members to the site. By providing a username, an email and entering in the same password twice all the necessary details to create an account have been entered. Then with a click on create an account all the entered data is checked to see if it is valid. If it is then an account has been created and if not then an error message will appear on the page. 
+* UI Design of page: The register page has four text fields for the username, email, password, password re-enter. The page has a button to create an account. The page has a link to direct users to the login page. After creating an account users are directed to the activity feed. All of the necessary features of the page are located conveniently in the center of the page. A description of the site is underneath all of the necessary features.
+Function calls on this page: 
+* register_user_with_information( username, password, email, name, location, skills, preferences) 
+* verify _info( username, password, email, name, location, skills, preferences)
+* redirect_to_home()
+* check_if_logged_in()
+
+[Login Page](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Sprint%201/User%20Interface/Login.png)
+* The login page allows registered users to log into the site by entering in their username with their password and clicking on the login button. If the login was successful then the user will be redirected to their activity feed. If the login attempt was unsuccessful an error message will appear on the page. Additionally on the login page there is a register button that when pressed will redirect to a page where one can become a registered user.
+* UI Design of page: The login page has two text fields for the username and password. The page has two buttons to login and register. All of the necessary features of the page are located conveniently in the center of the page.
+
+Function calls on this page: 
+* authenticate_user ( username, password)
+* redirect_to_home()
+* check_if_logged_in()
+
+
 
 
