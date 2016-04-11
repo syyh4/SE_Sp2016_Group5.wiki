@@ -52,4 +52,4 @@ https://github.com/syyh4/SE_Sp2016_Group5
 *  	The system’s response time for loading a screen must not exceed 500 milliseconds.
 *  	The system will use a hash and salt method of storing passwords to provide security.
 
-[Use Case](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Images_Assignment/Use_Case.jpg)
+![Use Case](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Images_Assignment/Use_Case.jpg)
