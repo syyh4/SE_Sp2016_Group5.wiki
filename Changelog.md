@@ -1,4 +1,3 @@
-9. Changelogs
 * 4/10
 Documentation Version 2 Completed
 * 4/7 
