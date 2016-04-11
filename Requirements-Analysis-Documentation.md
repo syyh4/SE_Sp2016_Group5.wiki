@@ -11,23 +11,23 @@ https://github.com/syyh4/SE_Sp2016_Group5
 (link in Github: https://github.com/syyh4/SE_Sp2016_Group5/wiki/Requirements-Analysis)
 
 ### User Requirements
-*There will be a login system for users.
-*There will be user profiles (User, Company, etc.).
-*The user profiles will have profile information (education, profile picture, etc.).
-*The user will be able to edit their profile information, job history, etc. 
-*The user profiles will have skills.
-*The user profiles will have endorsements.
-*The user profiles will have Interests.
-*The user profiles will display the user’s current job.
-*The user profiles will have a functionality to view job history.
-*The user profiles will display the user’s location.
-*There will be a search function available for users.
-*Users will have an ability to search for other users.
-*Users will have an ability to search for companies.
-*Users will have connections to other users.
-*Users will have the option to request to connect with other users.
-*The user will be able to browse other user’s profiles.
-*The user will be able to search for jobs on company profiles.
+* There will be a login system for users.
+* There will be user profiles (User, Company, etc.).
+* The user profiles will have profile information (education, profile picture, etc.).
+* The user will be able to edit their profile information, job history, etc. 
+* The user profiles will have skills.
+* The user profiles will have endorsements.
+* The user profiles will have Interests.
+* The user profiles will display the user’s current job.
+* The user profiles will have a functionality to view job history.
+* The user profiles will display the user’s location.
+* There will be a search function available for users.
+* Users will have an ability to search for other users.
+* Users will have an ability to search for companies.
+* Users will have connections to other users.
+* Users will have the option to request to connect with other users.
+* The user will be able to browse other user’s profiles.
+* The user will be able to search for jobs on company profiles.
 
 
  	###System Requirements
