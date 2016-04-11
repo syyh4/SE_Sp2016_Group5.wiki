@@ -45,3 +45,4 @@ https://github.com/syyh4/SE_Sp2016_Group5
 *  	The system must support at least 10,000 users.
 *  	The system’s response time for loading a screen must not exceed 500 milliseconds.
 *  	The system will use a hash and salt method of storing passwords to provide security.
+
