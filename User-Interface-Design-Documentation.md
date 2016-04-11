@@ -9,6 +9,7 @@ You can easily create an account with a username, password, password confirmatio
 [Company Profile Page](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Sprint%201/User%20Interface/CompanyProfile.png)
 * The company profile page displays information about a company. This includes the company’s name, location, and description. Also on the page is a list of current employees and their positions. Available positions in the company are also displayed on the page. Clicking on an employee will direct you to that employee’s user page.
 * UI Design of page:  the company page  displays the relevant information about the company at the top. The company’s name and location are displayed larger and to the right of an image of the company. The description of the company is displayed below the aforementioned company picture, company name, and company location. Below and to the left is a list of the current employees. The employees are listed with their name, location, and position one on top of the other. To the right of the current employees list is a list of available positions in the company.  These positions include a job title, a location, a description, and an estimated salary. This list is displayed similarly to the current employees list with available positions one on top of the other.
+
 Function calls on this page: 
 * fetch_company_info( companyId )
 * fetch_current_employees ( companyId )
