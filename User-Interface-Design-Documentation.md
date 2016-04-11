@@ -19,6 +19,7 @@ Function calls on this page:
 [Index Page](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Sprint%201/User%20Interface/Index.png)
 * The register page allows users to become registered members to the site. By providing a username, an email and entering in the same password twice all the necessary details to create an account have been entered. Then with a click on create an account all the entered data is checked to see if it is valid. If it is then an account has been created and if not then an error message will appear on the page. 
 * UI Design of page: The register page has four text fields for the username, email, password, password re-enter. The page has a button to create an account. The page has a link to direct users to the login page. After creating an account users are directed to the activity feed. All of the necessary features of the page are located conveniently in the center of the page. A description of the site is underneath all of the necessary features.
+
 Function calls on this page: 
 * register_user_with_information( username, password, email, name, location, skills, preferences) 
 * verify _info( username, password, email, name, location, skills, preferences)
@@ -34,6 +35,10 @@ Function calls on this page:
 * redirect_to_home()
 * check_if_logged_in()
 
+[Search Page](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Sprint%201/User%20Interface/Search.png)
+* The search page allows users to search for other accounts on the site. By entering in a search query and clicking search the user is provided with a list of relevant results. Clicking on a user or company in the results will direct you to that user’s or company's page.
+* UI Design of page: The search page has one text field for entering the search query and one button to execute the search. The number of results obtained from a search is displayed directly under the search field. There is a link under the search button that allows users to filter results. The results of the search are displayed underneath the search field and button located at top of the page.
 
-
+Function call on this page: 
+* search ( term, [filters])
 
