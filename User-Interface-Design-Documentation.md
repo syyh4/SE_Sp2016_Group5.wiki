@@ -5,7 +5,7 @@ You can easily create an account with a username, password, password confirmatio
 ##  Screens
 ### Connected Pages
 ### ![Connected Pages](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Sprint%201/User%20Interface/ConnectedPages.png)
-* Below is an image of all the current pages for sprint 2. The image shows which pages are connected. Details of how each one is connected to the other is specifically described in that pages section of this document.
+* Above is an image of all the current pages for sprint 2. The image shows which pages are connected. Details of how each one is connected to the other is specifically described in that pages section of this document.
 
 ###Company Profile Page
 ### ![Company Profile Page](https://github.com/syyh4/SE_Sp2016_Group5/blob/master/Sprint%201/User%20Interface/CompanyProfile.png)
