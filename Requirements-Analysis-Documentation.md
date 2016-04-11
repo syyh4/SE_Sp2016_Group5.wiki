@@ -1,9 +1,15 @@
 # Linkedin
 
-## Authors: Luke Anderson, Ethan Hannah, Wil Thuston, Anthony Forsythe, Shizeng Yao
+### Authors
+- Luke Anderson
+- Ethan Hannah
+- Wil Thuston
+- Anthony Forsythe
+- Shizeng Yao
 
-Version: 1.0
-Date: Mar 18th, 2016
+_Version: 2.0_
+
+_Date Last Updated: April 10th, 2016_
  
 ## 1. Github repository:
 https://github.com/syyh4/SE_Sp2016_Group5
