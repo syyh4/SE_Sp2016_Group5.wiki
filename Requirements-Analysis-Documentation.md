@@ -38,6 +38,8 @@ https://github.com/syyh4/SE_Sp2016_Group5
 * 	The system must be able to have multiple users.
 *  	The system will limit access to authorized users
 *  	The system will allow users to enter in details about their skills,endorsements, and interests.
+* The system will allow users to endorse other users for their skills.
+
  
 	###Non-Functional Requirements
 *  	The system must support at least 10,000 users.
