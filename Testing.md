@@ -42,6 +42,9 @@ Users will test the software to make sure it can handle real world application a
 **Sending/Receiving messages**
 * Input: User sends a message to another user
 * Output: The user that was sent a message receives the message
+* Input: User attempts to send an empty message
+* Output: An error appears informing the user that there must be data in the message
+
 
 **Adding Posts**
 * Input: User submits a post
@@ -68,13 +71,13 @@ Users will test the software to make sure it can handle real world application a
 
 
 #Regression Testing#
-**Description:** Regression testing is making sure that when adding new code and functionality to the project the previous project's functions still preform correctly after it was altered or interfaced with the changes.
-<br>**Our Regression Testing Plan:** We will make use of github to know how the project changes. The testing guy for each sprint will test daily all functionality of the project that was affected by changes. When our team meets up and works hard together adding a lot of changes we will collaboratively communicate what we are changing and we will be preforming tests after we make significant changes.
+**Description:** Regression testing is making sure that when adding new code and functionality to the project the previous project's functions still perform correctly after it was altered or interfaced with the changes. 
+<br>**Our Regression Testing Plan:** We will make use of github to know how the project changes. The testing guy for each sprint will test daily all functionality of the project that was affected by changes. When our team meets up and works hard together adding a lot of changes we will collaboratively communicate what we are changing and we will be performing tests after we make significant changes.
 
 #Integration Testing#
-**Our Integration Testing Plan:** Our team will preform integration testing by checking that program components integrate and interact as expected. Using github we will be able to see the code for the separate components which will help us in preforming our integration testing.
+**Our Integration Testing Plan:** Our Integration Testing Plan: Our team will perform integration testing by checking that program components integrate and interact as expected. Using github we will be able to see the code for the separate components which will help us in performing our integration testing. 
 <br>
-**What needs to be integrated? When?** The model, view and controller of our project needs to be integrated together. The azure database needs to be integrated with the bootstrap made website. All of these components need to be integrated together whenever possible. Integrating the components into the project will make the project easier to test and  will ensure that all the components of the project will work together flawlessly at the end of the project. 
+**What needs to be integrated? When?** The model, view and controller of our project needs to be integrated together. The azure database needs to be integrated with the bootstrap made website. All of these components need to be integrated together whenever possible. Integrating the components into the project will make the project easier to test and will ensure that all the components of the project will work together flawlessly at the end of the project.
 
 # Verification Tests and Validation Tests #
 **Verification:**
