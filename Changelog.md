@@ -1,15 +1,15 @@
-* 4/10
-* * Documentation Version 2 Completed
-* 4/7 
-* * Team Meeting Notes: https://github.com/syyh4/SE_Sp2016_Group5/wiki/Sprint-2
-* * Stub Calls Completed
-* * Company Page Created: http://52.165.38.69/company.php
-* * ERD (Chen Notation) updated
- * 3/25
-* * Requirements Analysis Documentation For Sprint 1 Completed: https://github.com/syyh4/SE_Sp2016_Group5/wiki/Requirements-Analysis-Documentation
-* * Database Design Documentation For Sprint 1 Completed https://github.com/syyh4/SE_Sp2016_Group5/wiki/Database-Design-Documentation
-* * User Interface Design Documentation For Sprint 1 Completed https://github.com/syyh4/SE_Sp2016_Group5/wiki/User-Interface-Design-Documentation
-* *  Testing Documentation For Sprint 1 Completed https://github.com/syyh4/SE_Sp2016_Group5/wiki/Testing
- * 3/24
-* * Team Meeting Notes https://github.com/syyh4/SE_Sp2016_Group5/wiki/Sprint-1
-* * Setup Azure server
+4/10
+* Documentation Version 2 Completed
+4/7 
+*  Team Meeting Notes: https://github.com/syyh4/SE_Sp2016_Group5/wiki/Sprint-2
+*  Stub Calls Completed
+*  Company Page Created: http://52.165.38.69/company.php
+*  ERD (Chen Notation) updated
+3/25
+*  Requirements Analysis Documentation For Sprint 1 Completed: https://github.com/syyh4/SE_Sp2016_Group5/wiki/Requirements-Analysis-Documentation
+* Database Design Documentation For Sprint 1 Completed https://github.com/syyh4/SE_Sp2016_Group5/wiki/Database-Design-Documentation
+* User Interface Design Documentation For Sprint 1 Completed https://github.com/syyh4/SE_Sp2016_Group5/wiki/User-Interface-Design-Documentation
+* Testing Documentation For Sprint 1 Completed https://github.com/syyh4/SE_Sp2016_Group5/wiki/Testing
+3/24
+* Team Meeting Notes https://github.com/syyh4/SE_Sp2016_Group5/wiki/Sprint-1
+* Setup Azure server
