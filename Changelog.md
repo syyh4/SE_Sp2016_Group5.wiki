@@ -7,6 +7,7 @@
 * Evan worked on the login page.
 * Ethan worked on the UI.
 * Wil worked on the registration page's PHP.
+* Documentation was created for Sprint 3.
 
 ###4/14
 *   Activity page created: http://52.165.38.69/activity.php
