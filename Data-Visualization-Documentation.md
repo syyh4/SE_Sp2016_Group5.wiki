@@ -8,6 +8,8 @@ Mainly utilizing line graphs, this category encompasses all charts whose dataset
   - How has the average and median salary of company x's employees changed over the past 30 years?
   - How does company x's growth in size (as measured by employee count) compared with company y's over the past 10 years?
 
+![Line Graph](http://i.imgur.com/SLKB8UD.png)
+
 #### Snapshot Graphs
 Utilizing bar, pie, and polar area charts, these graphs are meant to help make sense of a user's (either a person or company) information at a specific point in time. Examples include:
   - A breakdown of company employees by gender.
