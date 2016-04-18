@@ -1,3 +1,9 @@
+### 4/17
+* Anthony worked on the registration controller page.
+* Evan worked on the login page.
+* Ethan worked on the UI.
+* Wil worked on the registration page's PHP.
+
 ### 4/10
 * Documentation Version 2 Completed
 
