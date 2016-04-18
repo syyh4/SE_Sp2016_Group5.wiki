@@ -25,5 +25,5 @@ These graphs are meant to illustrate user activity on the site. They would only 
 ---
 
 #### Technologies Used
-Aside from the basic LAMP stack driving our application, data visualization will be driven by [AngularJS](https://angularjs.org/) and [Chart.js](http://www.chartjs.org/), conveniently brought together in one library [angular-chart.js](http://jtblin.github.io/angular-chart.js/)
+Aside from the basic LAMP stack driving our application, data visualization will be driven by [AngularJS](https://angularjs.org/) and [Chart.js](http://www.chartjs.org/), conveniently brought together in one library : [angular-chart.js](http://jtblin.github.io/angular-chart.js/)
 
