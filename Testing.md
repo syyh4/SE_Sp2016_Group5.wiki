@@ -98,3 +98,8 @@ Users will test the software to make sure it can handle real world application a
 * Testing whether the software is fit for use and satisfies the business need
 * Evaluating the final project to check if it meets the business needs
 * Tests checking if we are building the right product
+
+<br>
+**Edge Cases**
+* x
+* x
