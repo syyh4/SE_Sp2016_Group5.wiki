@@ -100,6 +100,6 @@ Users will test the software to make sure it can handle real world application a
 * Tests checking if we are building the right product
 
 <br>
-**Edge Cases**
+# Edge Cases #
 * x
 * x
