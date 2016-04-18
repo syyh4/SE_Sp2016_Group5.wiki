@@ -103,5 +103,4 @@ Users will test the software to make sure it can handle real world application a
 # Edge Cases #
 * We have an idea of job filtering based off attributes of a city, including age demographics, housing market, etc. all as queries. An edge case for this type of enquiring these types of attributes could get too complicated and end up taking forever to compute.  
 * Our system is required to do XXX, but in this situation, XXX can happen resulting in XXX.
-* Job suggestion algorithm
-too many records in the database, single database and single tables. over time if left unattended, they would grow too big.
+* We are only using one database on one server on a very limited scale. If left unattended, the database could grow too big and clog up memory. For example, the job suggestion algorithm would take an exponentially long period of time to calculate.
