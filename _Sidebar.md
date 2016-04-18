@@ -4,7 +4,7 @@
 - [[Database Design | Database Design Documentation]]
 - [[Tables (ERD)| ERD ]]
 - [[User Interface Design | User Interface Design Documentation]]
-- [[Data Visualiation | Data Visualization Documentation]]
+- [[Data Visualization | Data Visualization Documentation]]
 - [[Testing | Testing]]
 - [[Changelogs | Changelog]]
 
