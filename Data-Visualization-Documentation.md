@@ -1,1 +1,1 @@
-x
+Plan what you would like to do and how you would like to do it.
