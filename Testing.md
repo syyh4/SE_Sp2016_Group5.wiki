@@ -101,6 +101,7 @@ Users will test the software to make sure it can handle real world application a
 
 <br>
 # Edge Cases #
-* x
-* x
-* x
+* We have an idea of job filtering based off attributes of a city, including age demographics, housing market, etc. all as queries. An edge case for this type of enquiring these types of attributes could get too complicated and end up taking forever to compute.  
+* Our system is required to do XXX, but in this situation, XXX can happen resulting in XXX.
+* Job suggestion algorithm
+too many records in the database, single database and single tables. over time if left unattended, they would grow too big.
