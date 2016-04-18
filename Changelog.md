@@ -8,6 +8,13 @@
 * Ethan worked on the UI.
 * Wil worked on the registration page's PHP.
 
+###4/14
+*   Activity page created: http://52.165.38.69/activity.php
+*   Search page created: http://52.165.38.69/search.php
+
+### 4/12
+* Login page created: http://52.165.38.69/login.php
+
 ### 4/10
 * Documentation Version 2 Completed
 
