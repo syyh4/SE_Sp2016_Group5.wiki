@@ -24,10 +24,10 @@ These graphs are meant to illustrate user activity on the site. They would only 
   - Traffic en route to a company's page over the past week/month/year/etc.
   - Total site traffic
   - Total traffic grouped by month
-![Meta Graphs](https://www.dropbox.com/s/75r7s7awl9id0ag/Screenshot%202016-04-18%2000.24.32.png?dl=0)
+![Meta Graphs](http://i.imgur.com/KQJpncq.png)
 
 
 ---
 
-#### Technologies Used
+### Technologies Used
 Aside from the basic LAMP stack driving our application, data visualization will be driven by [AngularJS](https://angularjs.org/) and [Chart.js](http://www.chartjs.org/), conveniently brought together in one library : [angular-chart.js](http://jtblin.github.io/angular-chart.js/)
