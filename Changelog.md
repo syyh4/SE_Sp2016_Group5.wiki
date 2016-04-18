@@ -1,3 +1,7 @@
+### 4/18
+* Turned in Sprint 2 re-submission.
+* Turned in Sprint 3
+
 ### 4/17
 * Anthony worked on the registration controller page.
 * Evan worked on the login page.
