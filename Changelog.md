@@ -1,3 +1,10 @@
+###4/24
+* Submitted Sprint 4.
+
+###4/21
+*  Ethan, Evan, and Wil created the group presentation powerpoint.
+*  Anthony worked on data visualization, the login page, and the database.
+
 ### 4/18
 * Turned in Sprint 2 re-submission.
 * Turned in Sprint 3
