@@ -1,8 +1,13 @@
+###5/8
+* Updated ReadMe file with deploying method.
+* Worked on search function.
+* Submitted final documentation on Canvas.
+
 ###4/24
 * Submitted Sprint 4.
 
 ###4/21
-*  Ethan, Evan, and Wil created the group presentation powerpoint.
+*  Ethan, Shizeng, and Wil created the group presentation powerpoint.
 *  Anthony worked on data visualization, the login page, and the database.
 
 ### 4/18
@@ -11,7 +16,7 @@
 
 ### 4/17
 * Anthony worked on the registration controller page.
-* Evan worked on the login page.
+* Shizeng worked on the login page.
 * Ethan worked on the UI.
 * Wil worked on the registration page's PHP.
 * Documentation was created for Sprint 3.
